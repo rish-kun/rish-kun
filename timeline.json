@@ -1,0 +1,1839 @@
+{
+  "generatedAt": "2026-11-27T22:37:18Z",
+  "login": "rish-kun",
+  "months": [
+    {
+      "month": "2020-01",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2020-02",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2020-03",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2020-04",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2020-05",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2020-06",
+      "total": 21,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 21,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2020-07",
+      "total": 52,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 38,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 14,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2020-08",
+      "total": 104,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 104,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2020-09",
+      "total": 128,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 97,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "Other org work",
+          "commits": 19,
+          "public": false
+        },
+        {
+          "label": "Private side projects",
+          "commits": 12,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2020-10",
+      "total": 67,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 60,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 7,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2020-11",
+      "total": 10,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 9,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2020-12",
+      "total": 5,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 4,
+          "public": false
+        },
+        {
+          "label": "Early projects (school years)",
+          "commits": 1,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2021-01",
+      "total": 6,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 4,
+          "public": false
+        },
+        {
+          "label": "Early projects (school years)",
+          "commits": 2,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2021-02",
+      "total": 1,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2021-03",
+      "total": 50,
+      "groups": [
+        {
+          "label": "djank",
+          "commits": 50,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        }
+      ]
+    },
+    {
+      "month": "2021-04",
+      "total": 55,
+      "groups": [
+        {
+          "label": "djank",
+          "commits": 43,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 9,
+          "public": false
+        },
+        {
+          "label": "Early projects (school years)",
+          "commits": 3,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2021-05",
+      "total": 45,
+      "groups": [
+        {
+          "label": "djank",
+          "commits": 22,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 10,
+          "public": false
+        },
+        {
+          "label": "Other org work",
+          "commits": 9,
+          "public": false
+        },
+        {
+          "label": "Early projects (school years)",
+          "commits": 4,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2021-06",
+      "total": 39,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 18,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "djank",
+          "commits": 18,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 3,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2021-07",
+      "total": 22,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 18,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 4,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2021-08",
+      "total": 42,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 33,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "djank",
+          "commits": 7,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 2,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2021-09",
+      "total": 6,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 6,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2021-10",
+      "total": 9,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 9,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2021-11",
+      "total": 1,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2021-12",
+      "total": 15,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 13,
+          "public": false
+        },
+        {
+          "label": "Early projects (school years)",
+          "commits": 2,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        }
+      ]
+    },
+    {
+      "month": "2022-01",
+      "total": 4,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 4,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2022-02",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-03",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-04",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-05",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-06",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-07",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-08",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-09",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-10",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-11",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2022-12",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-01",
+      "total": 7,
+      "groups": [
+        {
+          "label": "timetable_maker",
+          "commits": 4,
+          "public": true,
+          "url": "https://github.com/rish-kun/timetable_maker",
+          "description": "Timetable Maker is a project aimed at generating and managing timetables efficiently"
+        },
+        {
+          "label": "Other org work",
+          "commits": 3,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2023-02",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-03",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-04",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-05",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-06",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-07",
+      "total": 12,
+      "groups": [
+        {
+          "label": "djank",
+          "commits": 12,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        }
+      ]
+    },
+    {
+      "month": "2023-08",
+      "total": 14,
+      "groups": [
+        {
+          "label": "BankSys",
+          "commits": 11,
+          "public": true,
+          "url": "https://github.com/rish-kun/BankSys",
+          "description": "An expense tracking application made using Django"
+        },
+        {
+          "label": "djank",
+          "commits": 3,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        }
+      ]
+    },
+    {
+      "month": "2023-09",
+      "total": 2,
+      "groups": [
+        {
+          "label": "BankSys",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/BankSys",
+          "description": "An expense tracking application made using Django"
+        }
+      ]
+    },
+    {
+      "month": "2023-10",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-11",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2023-12",
+      "total": 5,
+      "groups": [
+        {
+          "label": "Early projects (school years)",
+          "commits": 3,
+          "public": false,
+          "description": "Python, Django and Discord-bot projects from school."
+        },
+        {
+          "label": "BankSys",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/BankSys",
+          "description": "An expense tracking application made using Django"
+        }
+      ]
+    },
+    {
+      "month": "2024-01",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2024-02",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2024-03",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2024-04",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2024-05",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2024-06",
+      "total": 0,
+      "groups": []
+    },
+    {
+      "month": "2024-07",
+      "total": 4,
+      "groups": [
+        {
+          "label": "Native Apple apps (Swift)",
+          "commits": 4,
+          "public": false,
+          "description": "Personal iOS and macOS apps in SwiftUI."
+        }
+      ]
+    },
+    {
+      "month": "2024-08",
+      "total": 14,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 14,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2024-09",
+      "total": 43,
+      "groups": [
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 13,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "rish-kun.github.io",
+          "commits": 11,
+          "public": true,
+          "url": "https://github.com/rish-kun/rish-kun.github.io",
+          "description": "My portfolio website"
+        },
+        {
+          "label": "BankSys",
+          "commits": 6,
+          "public": true,
+          "url": "https://github.com/rish-kun/BankSys",
+          "description": "An expense tracking application made using Django"
+        },
+        {
+          "label": "djank",
+          "commits": 6,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        },
+        {
+          "label": "timetable_maker",
+          "commits": 3,
+          "public": true,
+          "url": "https://github.com/rish-kun/timetable_maker",
+          "description": "Timetable Maker is a project aimed at generating and managing timetables efficiently"
+        },
+        {
+          "label": "Private side projects",
+          "commits": 2,
+          "public": false
+        },
+        {
+          "label": "csa-backend",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/csa-backend"
+        }
+      ]
+    },
+    {
+      "month": "2024-10",
+      "total": 47,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 21,
+          "public": false
+        },
+        {
+          "label": "cgpa-calc",
+          "commits": 9,
+          "public": true,
+          "url": "https://github.com/rish-kun/cgpa-calc"
+        },
+        {
+          "label": "cinemacloud",
+          "commits": 9,
+          "public": true,
+          "url": "https://github.com/rish-kun/cinemacloud",
+          "description": "Book my show clone made in django (SSR) and hosted on DO"
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 4,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "djank",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        }
+      ]
+    },
+    {
+      "month": "2024-11",
+      "total": 91,
+      "groups": [
+        {
+          "label": "cinemacloud",
+          "commits": 79,
+          "public": true,
+          "url": "https://github.com/rish-kun/cinemacloud",
+          "description": "Book my show clone made in django (SSR) and hosted on DO"
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 8,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 3,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 1,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        }
+      ]
+    },
+    {
+      "month": "2024-12",
+      "total": 24,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 6,
+          "public": false
+        },
+        {
+          "label": "cgpa-calc",
+          "commits": 5,
+          "public": true,
+          "url": "https://github.com/rish-kun/cgpa-calc"
+        },
+        {
+          "label": "Hackathons",
+          "commits": 4,
+          "public": false,
+          "description": "Weekend builds for hackathons and online assessments."
+        },
+        {
+          "label": "cinemacloud",
+          "commits": 4,
+          "public": true,
+          "url": "https://github.com/rish-kun/cinemacloud",
+          "description": "Book my show clone made in django (SSR) and hosted on DO"
+        },
+        {
+          "label": "timetable_maker",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/timetable_maker",
+          "description": "Timetable Maker is a project aimed at generating and managing timetables efficiently"
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 1,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 1,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "djank",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/djank",
+          "description": "Djank is a free, online bank that uses fake money. You can sign up for an account and perform transactions like adding or withdrawing money."
+        }
+      ]
+    },
+    {
+      "month": "2025-01",
+      "total": 9,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 5,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 3,
+          "public": false
+        },
+        {
+          "label": "Other org work",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2025-02",
+      "total": 39,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 15,
+          "public": false
+        },
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 6,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 6,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "server-setup",
+          "commits": 6,
+          "public": true,
+          "url": "https://github.com/rish-kun/server-setup",
+          "description": "Server Setup Script"
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 5,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "Other org work",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2025-03",
+      "total": 6,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 3,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 3,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2025-04",
+      "total": 22,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 10,
+          "public": false
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 7,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "Other org work",
+          "commits": 3,
+          "public": false
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 1,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "server-setup",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/server-setup",
+          "description": "Server Setup Script"
+        }
+      ]
+    },
+    {
+      "month": "2025-05",
+      "total": 20,
+      "groups": [
+        {
+          "label": "Modo (startup)",
+          "commits": 7,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "WAChatReader",
+          "commits": 6,
+          "public": true,
+          "url": "https://github.com/rish-kun/WAChatReader",
+          "description": "WhatsApp Exported Chats Reader is a lightweight and user-friendly tool that parses and displays exported WhatsApp chat files (.txt) in a clean, readable format. "
+        },
+        {
+          "label": "Private side projects",
+          "commits": 5,
+          "public": false
+        },
+        {
+          "label": "server-setup",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/server-setup",
+          "description": "Server Setup Script"
+        }
+      ]
+    },
+    {
+      "month": "2025-06",
+      "total": 143,
+      "groups": [
+        {
+          "label": "Modo (startup)",
+          "commits": 80,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 46,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 12,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 5,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2025-07",
+      "total": 48,
+      "groups": [
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 26,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 11,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 10,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2025-08",
+      "total": 275,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 175,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 43,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 25,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 18,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 12,
+          "public": false
+        },
+        {
+          "label": "Other org work",
+          "commits": 2,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2025-09",
+      "total": 152,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 53,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 43,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 22,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 20,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 5,
+          "public": false
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 3,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "recruitment-email",
+          "commits": 3,
+          "public": true,
+          "url": "https://github.com/rish-kun/recruitment-email"
+        },
+        {
+          "label": "ai-agents",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/ai-agents"
+        },
+        {
+          "label": "websocket-elixir",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/websocket-elixir"
+        }
+      ]
+    },
+    {
+      "month": "2025-10",
+      "total": 311,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 235,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 33,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 18,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 16,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "recruitment-email",
+          "commits": 8,
+          "public": true,
+          "url": "https://github.com/rish-kun/recruitment-email"
+        },
+        {
+          "label": "dbsnap",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/dbsnap",
+          "description": "A db backup tool for postgres databases running in docker containers"
+        }
+      ]
+    },
+    {
+      "month": "2025-11",
+      "total": 478,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 233,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 49,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 41,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 39,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "dbsnap",
+          "commits": 31,
+          "public": true,
+          "url": "https://github.com/rish-kun/dbsnap",
+          "description": "A db backup tool for postgres databases running in docker containers"
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 27,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 25,
+          "public": false
+        },
+        {
+          "label": "DoSOC",
+          "commits": 24,
+          "public": true,
+          "url": "https://github.com/rish-kun/DoSOC",
+          "description": "AI Project: Digital ocean Security Operations Center. "
+        },
+        {
+          "label": "Other org work",
+          "commits": 5,
+          "public": false
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 2,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "server-setup",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/server-setup",
+          "description": "Server Setup Script"
+        }
+      ]
+    },
+    {
+      "month": "2025-12",
+      "total": 138,
+      "groups": [
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 77,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 46,
+          "public": false
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 8,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 5,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 1,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "Other org work",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2026-01",
+      "total": 252,
+      "groups": [
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 78,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 70,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
+        },
+        {
+          "label": "Other org work",
+          "commits": 70,
+          "public": false
+        },
+        {
+          "label": "Private side projects",
+          "commits": 28,
+          "public": false
+        },
+        {
+          "label": "dotfiles",
+          "commits": 6,
+          "public": true,
+          "url": "https://github.com/rish-kun/dotfiles",
+          "description": "my config dotfiles"
+        }
+      ]
+    },
+    {
+      "month": "2026-02",
+      "total": 318,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 140,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 51,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 29,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 28,
+          "public": false
+        },
+        {
+          "label": "ses-emailer",
+          "commits": 20,
+          "public": true,
+          "url": "https://github.com/rish-kun/ses-emailer",
+          "description": "SES Emailing client"
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 19,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "Hackathons",
+          "commits": 8,
+          "public": false,
+          "description": "Weekend builds for hackathons and online assessments."
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 5,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "alphastream",
+          "commits": 5,
+          "public": true,
+          "url": "https://github.com/rish-kun/alphastream"
+        },
+        {
+          "label": "Other org work",
+          "commits": 4,
+          "public": false
+        },
+        {
+          "label": "amux",
+          "commits": 4,
+          "public": true,
+          "url": "https://github.com/rish-kun/amux",
+          "description": "amux - An agent Multiplexer"
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 2,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
+        },
+        {
+          "label": "timetracker",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/timetracker",
+          "description": "an app like Session built using tauri and svelte"
+        },
+        {
+          "label": "dbsnap",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/dbsnap",
+          "description": "A db backup tool for postgres databases running in docker containers"
+        }
+      ]
+    },
+    {
+      "month": "2026-03",
+      "total": 245,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 82,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 78,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "alphastream",
+          "commits": 21,
+          "public": true,
+          "url": "https://github.com/rish-kun/alphastream"
+        },
+        {
+          "label": "Private side projects",
+          "commits": 19,
+          "public": false
+        },
+        {
+          "label": "amux",
+          "commits": 13,
+          "public": true,
+          "url": "https://github.com/rish-kun/amux",
+          "description": "amux - An agent Multiplexer"
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 12,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "rish-kun.github.io",
+          "commits": 10,
+          "public": true,
+          "url": "https://github.com/rish-kun/rish-kun.github.io",
+          "description": "My portfolio website"
+        },
+        {
+          "label": "Other org work",
+          "commits": 5,
+          "public": false
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 3,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
+        },
+        {
+          "label": "ses-emailer",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/ses-emailer",
+          "description": "SES Emailing client"
+        }
+      ]
+    },
+    {
+      "month": "2026-04",
+      "total": 169,
+      "groups": [
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 83,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 74,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 6,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "Other org work",
+          "commits": 3,
+          "public": false
+        },
+        {
+          "label": "WSC finance club: web & trading infra",
+          "commits": 2,
+          "public": false,
+          "description": "Website, recruitment platform and a redis-streams pipeline for live trading strategies."
+        },
+        {
+          "label": "Vitalize Health (internship)",
+          "commits": 1,
+          "public": false,
+          "description": "NestJS backend on a FHIR schema, integrated with India's ABDM health network."
+        }
+      ]
+    },
+    {
+      "month": "2026-05",
+      "total": 13,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 7,
+          "public": false
+        },
+        {
+          "label": "Vitalize Health (internship)",
+          "commits": 3,
+          "public": false,
+          "description": "NestJS backend on a FHIR schema, integrated with India's ABDM health network."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Other org work",
+          "commits": 1,
+          "public": false
+        },
+        {
+          "label": "ses-emailer",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/ses-emailer",
+          "description": "SES Emailing client"
+        }
+      ]
+    },
+    {
+      "month": "2026-06",
+      "total": 39,
+      "groups": [
+        {
+          "label": "Private side projects",
+          "commits": 14,
+          "public": false
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 9,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
+        },
+        {
+          "label": "Other org work",
+          "commits": 9,
+          "public": false
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 4,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Vitalize Health (internship)",
+          "commits": 3,
+          "public": false,
+          "description": "NestJS backend on a FHIR schema, integrated with India's ABDM health network."
+        }
+      ]
+    },
+    {
+      "month": "2026-07",
+      "total": 145,
+      "groups": [
+        {
+          "label": "OpsPilot (Vayu AI hackathon)",
+          "commits": 50,
+          "public": false,
+          "description": "Ops agent with a safety layer and evals, built with team SENTINALS."
+        },
+        {
+          "label": "semantic-cache",
+          "commits": 29,
+          "public": true,
+          "url": "https://github.com/rish-kun/semantic-cache"
+        },
+        {
+          "label": "Private side projects",
+          "commits": 22,
+          "public": false
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 18,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "dsa-tracker",
+          "commits": 18,
+          "public": true,
+          "url": "https://github.com/rish-kun/dsa-tracker"
+        },
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 5,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "Hackathons",
+          "commits": 2,
+          "public": false,
+          "description": "Weekend builds for hackathons and online assessments."
+        },
+        {
+          "label": "Vitalize Health (internship)",
+          "commits": 1,
+          "public": false,
+          "description": "NestJS backend on a FHIR schema, integrated with India's ABDM health network."
+        }
+      ]
+    },
+    {
+      "month": "2026-08",
+      "total": 144,
+      "groups": [
+        {
+          "label": "hushnote",
+          "commits": 86,
+          "public": true,
+          "url": "https://github.com/rish-kun/hushnote"
+        },
+        {
+          "label": "Hackathons",
+          "commits": 43,
+          "public": false,
+          "description": "Weekend builds for hackathons and online assessments."
+        },
+        {
+          "label": "dsa-tracker",
+          "commits": 9,
+          "public": true,
+          "url": "https://github.com/rish-kun/dsa-tracker"
+        },
+        {
+          "label": "semantic-cache",
+          "commits": 2,
+          "public": true,
+          "url": "https://github.com/rish-kun/semantic-cache"
+        },
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 1,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "DoSOC",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/DoSOC",
+          "description": "AI Project: Digital ocean Security Operations Center. "
+        },
+        {
+          "label": "Private side projects",
+          "commits": 1,
+          "public": false
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "total": 135,
+      "groups": [
+        {
+          "label": "Coding-agent research",
+          "commits": 60,
+          "public": false,
+          "description": "Agent harnesses and SWE-agent experiments."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 41,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "MusicBlock",
+          "commits": 13,
+          "public": true,
+          "url": "https://github.com/rish-kun/MusicBlock"
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 12,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "Native Apple apps (Swift)",
+          "commits": 4,
+          "public": false,
+          "description": "Personal iOS and macOS apps in SwiftUI."
+        },
+        {
+          "label": "Private side projects",
+          "commits": 4,
+          "public": false
+        },
+        {
+          "label": "OpsPilot (Vayu AI hackathon)",
+          "commits": 1,
+          "public": false,
+          "description": "Ops agent with a safety layer and evals, built with team SENTINALS."
+        }
+      ]
+    },
+    {
+      "month": "2026-10",
+      "total": 1480,
+      "groups": [
+        {
+          "label": "Openlane: job & internship finder",
+          "commits": 579,
+          "public": false,
+          "description": "Eligibility-aware job and internship finder with live employer inventories. Solo project."
+        },
+        {
+          "label": "Native Apple apps (Swift)",
+          "commits": 574,
+          "public": false,
+          "description": "Personal iOS and macOS apps in SwiftUI."
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 113,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "claude-tracker",
+          "commits": 95,
+          "public": true,
+          "url": "https://github.com/rish-kun/claude-tracker",
+          "description": "Track Claude Code plan usage across a team sharing Claude subscriptions"
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 75,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
+        },
+        {
+          "label": "BITS fest backends (Oasis & Apogee)",
+          "commits": 23,
+          "public": false,
+          "description": "Django registration, payments, QR entry and notifications for BITS Pilani's cultural and tech fests."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 21,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        }
+      ]
+    },
+    {
+      "month": "2026-11",
+      "total": 1127,
+      "groups": [
+        {
+          "label": "Native Apple apps (Swift)",
+          "commits": 309,
+          "public": false,
+          "description": "Personal iOS and macOS apps in SwiftUI."
+        },
+        {
+          "label": "DealProof (ContextCon)",
+          "commits": 263,
+          "public": true,
+          "url": "https://github.com/rish-kun/contextcon",
+          "description": "Acquisition-target screening agent with a sourced claim ledger."
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 190,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
+        },
+        {
+          "label": "Coursework & ML",
+          "commits": 144,
+          "public": false,
+          "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "BITS student welfare portal",
+          "commits": 101,
+          "public": false,
+          "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "Coding-agent research",
+          "commits": 63,
+          "public": false,
+          "description": "Agent harnesses and SWE-agent experiments."
+        },
+        {
+          "label": "dbhack",
+          "commits": 27,
+          "public": true,
+          "url": "https://github.com/rish-kun/dbhack"
+        },
+        {
+          "label": "Hackathons",
+          "commits": 16,
+          "public": false,
+          "description": "Weekend builds for hackathons and online assessments."
+        },
+        {
+          "label": "prox-monorepo",
+          "commits": 8,
+          "public": true,
+          "url": "https://github.com/rish-kun/prox-monorepo",
+          "description": "prox: personal fork of CLIProxyAPI with its management panel (quota forecast, prioritised routing)"
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 4,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "claude-tracker",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/claude-tracker",
+          "description": "Track Claude Code plan usage across a team sharing Claude subscriptions"
+        },
+        {
+          "label": "hushnote",
+          "commits": 1,
+          "public": true,
+          "url": "https://github.com/rish-kun/hushnote"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+name: Refresh commit timeline
+
+# Runs only on a schedule or by hand. Never add pull_request or
+# pull_request_target: this is a public repo, and fork PRs must not be able
+# to reach TIMELINE_TOKEN or TIMELINE_GROUPS.
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Mondays 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: timeline
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    # The whole job runs only for main, so a manual run from another branch or
+    # a tag never gets the secrets. The secrets live in the "timeline"
+    # environment, which is restricted to main (see docs/timeline-token.md).
+    if: github.ref == 'refs/heads/main'
+    environment: timeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write # push the refreshed timeline.json and assets/
+    steps:
+      - name: Check out
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # No token left in .git/config; only the push step authenticates.
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Run unit tests
+        shell: bash
+        run: PYTHONPATH=tools python3 -m unittest discover -s tests -v
+
+      # No caching of fetched data anywhere in this workflow: caches in a
+      # public repo can be read from fork PRs.
+      - name: Build timeline
+        id: build
+        shell: bash
+        env:
+          TIMELINE_TOKEN: ${{ secrets.TIMELINE_TOKEN }}
+          TIMELINE_GROUPS: ${{ secrets.TIMELINE_GROUPS }}
+        run: |
+          if [ -z "${TIMELINE_TOKEN//[[:space:]]/}" ]; then
+            echo "::notice::TIMELINE_TOKEN secret is not set; skipping the timeline refresh. See docs/timeline-token.md."
+            echo "built=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ -z "${TIMELINE_GROUPS//[[:space:]]/}" ]; then
+            echo "::notice::TIMELINE_GROUPS secret is not set; skipping the timeline refresh so private work isn't relabelled. See docs/timeline-token.md."
+            echo "built=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          PYTHONPATH=tools python3 -m timeline --out-dir . --require-rules --expect-login rish-kun
+          echo "built=true" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push changes
+        if: steps.build.outputs.built == 'true'
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- timeline.json assets/timeline-light.svg assets/timeline-dark.svg
+          if git diff --cached --quiet; then
+            echo "Timeline unchanged; nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: refresh commit timeline"
+          # The token is passed for this one command only, never stored.
+          auth="$(printf 'x-access-token:%s' "${GITHUB_TOKEN}" | base64 -w0)"
+          echo "::add-mask::${auth}"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth}" \
+            push origin "HEAD:refs/heads/main"
