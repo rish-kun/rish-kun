@@ -29,4 +29,4 @@ I build backends and the infrastructure they run on, and AI agents with guardrai
   <img alt="Stacked bar chart of monthly default-branch commits by repository or project theme" src="assets/timeline-light.svg" width="830">
 </picture>
 
-Monthly default-branch commits from GitHub's contributor stats, including private and organisation repos grouped by theme instead of named.
+Monthly default-branch commits from GitHub's contributor stats, including private and organisation repos grouped by theme instead of named. A GitHub Action refreshes it weekly.
