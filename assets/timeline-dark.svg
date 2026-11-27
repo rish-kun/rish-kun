@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="364" viewBox="0 0 830 364" role="img" aria-label="Commits per month from January 2023 to November 2026: 5,972 in total." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
-<text x="44" y="14" fill="#9198a1" font-size="11">Commits per month</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="380" viewBox="0 0 830 380" role="img" aria-label="Commits per month from April 2026 to November 2026: 3,254 in total." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
+<text x="44" y="14" fill="#9198a1" font-size="11">Commits per month, last 8 months</text>
 <g class="grid">
 <line x1="44" x2="824" y1="165.5" y2="165.5" stroke="#262c34"/>
 <line x1="44" x2="824" y1="99.5" y2="99.5" stroke="#262c34"/>
@@ -10,347 +10,6 @@
 <text x="36" y="38" text-anchor="end" fill="#9198a1" font-size="11">1,500</text>
 </g>
 <g class="bars">
-<g class="month" data-month="2023-01">
-<title>January 2023: 7 commits
-timetable_maker: 4
-Other org work: 3</title>
-<rect x="44" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M46.16 230V230Q46.16 228 48.16 228H56.44Q58.44 228 58.44 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2023-02">
-<title>February 2023: no commits</title>
-<rect x="60.6" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-03">
-<title>March 2023: no commits</title>
-<rect x="77.19" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-04">
-<title>April 2023: no commits</title>
-<rect x="93.79" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-05">
-<title>May 2023: no commits</title>
-<rect x="110.38" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-06">
-<title>June 2023: no commits</title>
-<rect x="126.98" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-07">
-<title>July 2023: 12 commits
-djank: 12</title>
-<rect x="143.57" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M145.73 230V230Q145.73 228 147.73 228H156.01Q158.01 228 158.01 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2023-08">
-<title>August 2023: 14 commits
-BankSys: 11
-djank: 3</title>
-<rect x="160.17" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M162.33 230V230Q162.33 228 164.33 228H172.61Q174.61 228 174.61 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2023-09">
-<title>September 2023: 2 commits
-BankSys: 2</title>
-<rect x="176.77" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M178.92 230V230Q178.92 228 180.92 228H189.2Q191.2 228 191.2 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2023-10">
-<title>October 2023: no commits</title>
-<rect x="193.36" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-11">
-<title>November 2023: no commits</title>
-<rect x="209.96" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2023-12">
-<title>December 2023: 5 commits
-Early projects (school years): 3
-BankSys: 2</title>
-<rect x="226.55" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M228.71 230V230Q228.71 228 230.71 228H238.99Q240.99 228 240.99 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2024-01">
-<title>January 2024: no commits</title>
-<rect x="243.15" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2024-02">
-<title>February 2024: no commits</title>
-<rect x="259.74" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2024-03">
-<title>March 2024: no commits</title>
-<rect x="276.34" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2024-04">
-<title>April 2024: no commits</title>
-<rect x="292.94" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2024-05">
-<title>May 2024: no commits</title>
-<rect x="309.53" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2024-06">
-<title>June 2024: no commits</title>
-<rect x="326.13" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-</g>
-<g class="month" data-month="2024-07">
-<title>July 2024: 4 commits
-Native Apple apps (Swift): 4</title>
-<rect x="342.72" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M344.88 230V230Q344.88 228 346.88 228H355.16Q357.16 228 357.16 230V230Z" fill="#e24d8b"/>
-</g>
-<g class="month" data-month="2024-08">
-<title>August 2024: 14 commits
-Private side projects: 14</title>
-<rect x="359.32" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M361.48 230V230Q361.48 228 363.48 228H371.76Q373.76 228 373.76 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2024-09">
-<title>September 2024: 43 commits
-DVM: fest websites &amp; portals: 13
-rish-kun.github.io: 11
-BankSys: 6
-djank: 6
-timetable_maker: 3
-Private side projects: 2
-csa-backend: 2</title>
-<rect x="375.91" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M378.07 230V227.38Q378.07 224.38 381.07 224.38H387.35Q390.35 224.38 390.35 227.38V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2024-10">
-<title>October 2024: 47 commits
-Private side projects: 21
-cgpa-calc: 9
-cinemacloud: 9
-WSC finance club: web &amp; trading infra: 4
-DVM: fest websites &amp; portals: 2
-djank: 2</title>
-<rect x="392.51" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="394.67" y="229.48" width="12.28" height="0.52" fill="#9887ef"/>
-<rect x="394.67" y="229.22" width="12.28" height="0.26" fill="#eb6263"/>
-<path d="M394.67 229.22V226.86Q394.67 223.86 397.67 223.86H403.95Q406.95 223.86 406.95 226.86V229.22Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2024-11">
-<title>November 2024: 91 commits
-cinemacloud: 79
-DVM: fest websites &amp; portals: 8
-Coursework &amp; ML: 3
-Modo (startup): 1</title>
-<rect x="409.11" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="411.26" y="228.95" width="12.28" height="1.05" fill="#eb6263"/>
-<path d="M411.26 228.95V221.11Q411.26 218.11 414.26 218.11H420.54Q423.54 218.11 423.54 221.11V228.95Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2024-12">
-<title>December 2024: 24 commits
-Private side projects: 6
-cgpa-calc: 5
-Hackathons: 4
-cinemacloud: 4
-timetable_maker: 2
-Coursework &amp; ML: 1
-Modo (startup): 1
-djank: 1</title>
-<rect x="425.7" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M427.86 230V229.86Q427.86 226.86 430.86 226.86H437.14Q440.14 226.86 440.14 229.86V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-01">
-<title>January 2025: 9 commits
-BITS fest backends (Oasis &amp; Apogee): 5
-Private side projects: 3
-Other org work: 1</title>
-<rect x="442.3" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M444.46 230V230Q444.46 228 446.46 228H454.74Q456.74 228 456.74 230V230Z" fill="#d28e05"/>
-</g>
-<g class="month" data-month="2025-02">
-<title>February 2025: 39 commits
-Private side projects: 15
-BITS fest backends (Oasis &amp; Apogee): 6
-WSC finance club: web &amp; trading infra: 6
-server-setup: 6
-Modo (startup): 5
-Other org work: 1</title>
-<rect x="458.89" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M461.05 230V227.9Q461.05 224.9 464.05 224.9H470.33Q473.33 224.9 473.33 227.9V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-03">
-<title>March 2025: 6 commits
-BITS fest backends (Oasis &amp; Apogee): 3
-Private side projects: 3</title>
-<rect x="475.49" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M477.65 230V230Q477.65 228 479.65 228H487.93Q489.93 228 489.93 230V230Z" fill="#d28e05"/>
-</g>
-<g class="month" data-month="2025-04">
-<title>April 2025: 22 commits
-Private side projects: 10
-WSC finance club: web &amp; trading infra: 7
-Other org work: 3
-Modo (startup): 1
-server-setup: 1</title>
-<rect x="492.09" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M494.24 230V230Q494.24 227.13 497.12 227.13H503.65Q506.52 227.13 506.52 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-05">
-<title>May 2025: 20 commits
-Modo (startup): 7
-WAChatReader: 6
-Private side projects: 5
-server-setup: 2</title>
-<rect x="508.68" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M510.84 230V230Q510.84 227.39 513.45 227.39H520.51Q523.12 227.39 523.12 230V230Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-06">
-<title>June 2025: 143 commits
-Modo (startup): 80
-WSC finance club: web &amp; trading infra: 46
-BITS fest backends (Oasis &amp; Apogee): 12
-Private side projects: 5</title>
-<rect x="525.28" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="527.43" y="228.43" width="12.28" height="1.57" fill="#d28e05"/>
-<rect x="527.43" y="223.42" width="12.28" height="5.01" fill="#9887ef"/>
-<path d="M527.43 222.42V214.31Q527.43 211.31 530.43 211.31H536.71Q539.71 211.31 539.71 214.31V222.42Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-07">
-<title>July 2025: 48 commits
-WSC finance club: web &amp; trading infra: 26
-DVM: fest websites &amp; portals: 11
-BITS fest backends (Oasis &amp; Apogee): 10
-Private side projects: 1</title>
-<rect x="541.87" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="544.03" y="228.69" width="12.28" height="1.31" fill="#d28e05"/>
-<rect x="544.03" y="226.3" width="12.28" height="2.4" fill="#9887ef"/>
-<rect x="544.03" y="223.86" width="12.28" height="1.44" fill="#eb6263"/>
-<rect x="544.03" y="223.73" width="12.28" height="0.13" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-08">
-<title>August 2025: 275 commits
-BITS fest backends (Oasis &amp; Apogee): 175
-WSC finance club: web &amp; trading infra: 43
-Modo (startup): 25
-DVM: fest websites &amp; portals: 18
-Private side projects: 12
-Other org work: 2</title>
-<rect x="558.47" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="560.63" y="208.13" width="12.28" height="21.87" fill="#d28e05"/>
-<rect x="560.63" y="202.51" width="12.28" height="4.62" fill="#9887ef"/>
-<rect x="560.63" y="199.16" width="12.28" height="2.35" fill="#eb6263"/>
-<path d="M560.63 199.16V197.07Q560.63 194.07 563.63 194.07H569.91Q572.91 194.07 572.91 197.07V199.16Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-09">
-<title>September 2025: 152 commits
-BITS fest backends (Oasis &amp; Apogee): 53
-Modo (startup): 43
-WSC finance club: web &amp; trading infra: 22
-DVM: fest websites &amp; portals: 20
-Private side projects: 5
-Coursework &amp; ML: 3
-recruitment-email: 3
-ai-agents: 2
-websocket-elixir: 1</title>
-<rect x="575.06" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="577.22" y="224.07" width="12.28" height="5.93" fill="#d28e05"/>
-<rect x="577.22" y="221.2" width="12.28" height="1.87" fill="#9887ef"/>
-<rect x="577.22" y="218.59" width="12.28" height="1.61" fill="#eb6263"/>
-<path d="M577.22 217.59V213.14Q577.22 210.14 580.22 210.14H586.5Q589.5 210.14 589.5 213.14V217.59Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-10">
-<title>October 2025: 311 commits
-BITS fest backends (Oasis &amp; Apogee): 235
-WSC finance club: web &amp; trading infra: 33
-DVM: fest websites &amp; portals: 18
-BITS student welfare portal: 16
-recruitment-email: 8
-dbsnap: 1</title>
-<rect x="591.66" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="593.82" y="201.29" width="12.28" height="28.71" fill="#d28e05"/>
-<rect x="593.82" y="196.98" width="12.28" height="2.31" fill="#9887ef"/>
-<rect x="593.82" y="192.63" width="12.28" height="2.35" fill="#eb6263"/>
-<path d="M593.82 192.63V192.36Q593.82 189.36 596.82 189.36H603.1Q606.1 189.36 606.1 192.36V192.63Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-11">
-<title>November 2025: 478 commits
-BITS fest backends (Oasis &amp; Apogee): 233
-WSC finance club: web &amp; trading infra: 49
-DVM: fest websites &amp; portals: 41
-Modo (startup): 39
-dbsnap: 31
-BITS student welfare portal: 27
-Private side projects: 25
-DoSOC: 24
-Other org work: 5
-Coursework &amp; ML: 2
-server-setup: 2</title>
-<rect x="608.26" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="610.41" y="201.55" width="12.28" height="28.45" fill="#d28e05"/>
-<rect x="610.41" y="195.15" width="12.28" height="4.4" fill="#9887ef"/>
-<rect x="610.41" y="189.79" width="12.28" height="3.36" fill="#eb6263"/>
-<path d="M610.41 187.79V170.54Q610.41 167.54 613.41 167.54H619.69Q622.69 167.54 622.69 170.54V187.79Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2025-12">
-<title>December 2025: 138 commits
-WSC finance club: web &amp; trading infra: 77
-Private side projects: 46
-DVM: fest websites &amp; portals: 8
-Modo (startup): 5
-BITS student welfare portal: 1
-Other org work: 1</title>
-<rect x="624.85" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="627.01" y="220.94" width="12.28" height="9.06" fill="#9887ef"/>
-<rect x="627.01" y="218.89" width="12.28" height="1.05" fill="#eb6263"/>
-<path d="M627.01 218.89V214.97Q627.01 211.97 630.01 211.97H636.29Q639.29 211.97 639.29 214.97V218.89Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2026-01">
-<title>January 2026: 252 commits
-WSC finance club: web &amp; trading infra: 78
-Campus systems (ERP, complaints): 70
-Other org work: 70
-Private side projects: 28
-dotfiles: 6</title>
-<rect x="641.45" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="643.6" y="220.81" width="12.28" height="9.19" fill="#9887ef"/>
-<path d="M643.6 219.81V200.07Q643.6 197.07 646.6 197.07H652.89Q655.89 197.07 655.89 200.07V219.81Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2026-02">
-<title>February 2026: 318 commits
-BITS fest backends (Oasis &amp; Apogee): 140
-DVM: fest websites &amp; portals: 51
-WSC finance club: web &amp; trading infra: 29
-Private side projects: 28
-ses-emailer: 20
-BITS student welfare portal: 19
-Hackathons: 8
-Coursework &amp; ML: 5
-alphastream: 5
-Other org work: 4
-amux: 4
-Campus systems (ERP, complaints): 2
-timetracker: 2
-dbsnap: 1</title>
-<rect x="658.04" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="660.2" y="213.71" width="12.28" height="16.29" fill="#d28e05"/>
-<rect x="660.2" y="209.92" width="12.28" height="1.79" fill="#9887ef"/>
-<rect x="660.2" y="203.25" width="12.28" height="4.66" fill="#eb6263"/>
-<path d="M660.2 201.25V191.45Q660.2 188.45 663.2 188.45H669.48Q672.48 188.45 672.48 191.45V201.25Z" fill="#6e7681"/>
-</g>
-<g class="month" data-month="2026-03">
-<title>March 2026: 245 commits
-BITS fest backends (Oasis &amp; Apogee): 82
-DVM: fest websites &amp; portals: 78
-alphastream: 21
-Private side projects: 19
-amux: 13
-WSC finance club: web &amp; trading infra: 12
-rish-kun.github.io: 10
-Other org work: 5
-Campus systems (ERP, complaints): 3
-ses-emailer: 2</title>
-<rect x="674.64" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="676.8" y="220.29" width="12.28" height="9.71" fill="#d28e05"/>
-<rect x="676.8" y="217.72" width="12.28" height="1.57" fill="#9887ef"/>
-<rect x="676.8" y="208.53" width="12.28" height="9.19" fill="#eb6263"/>
-<path d="M676.8 207.53V200.99Q676.8 197.99 679.8 197.99H686.08Q689.08 197.99 689.08 200.99V207.53Z" fill="#6e7681"/>
-</g>
 <g class="month" data-month="2026-04">
 <title>April 2026: 169 commits
 BITS fest backends (Oasis &amp; Apogee): 83
@@ -359,11 +18,10 @@ BITS student welfare portal: 6
 Other org work: 3
 WSC finance club: web &amp; trading infra: 2
 Vitalize Health (internship): 1</title>
-<rect x="691.23" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="693.39" y="220.15" width="12.28" height="9.85" fill="#d28e05"/>
-<rect x="693.39" y="218.89" width="12.28" height="0.26" fill="#9887ef"/>
-<rect x="693.39" y="210.22" width="12.28" height="8.67" fill="#eb6263"/>
-<path d="M693.39 209.22V209.22Q693.39 207.92 694.7 207.92H704.37Q705.67 207.92 705.67 209.22V209.22Z" fill="#6e7681"/>
+<rect x="44" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="80.75" y="229.22" width="24" height="0.78" fill="#9887ef"/>
+<rect x="80.75" y="220.55" width="24" height="8.67" fill="#eb6263"/>
+<path d="M80.75 219.55V210.92Q80.75 207.92 83.75 207.92H101.75Q104.75 207.92 104.75 210.92V219.55Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-05">
 <title>May 2026: 13 commits
@@ -372,8 +30,8 @@ Vitalize Health (internship): 3
 DVM: fest websites &amp; portals: 1
 Other org work: 1
 ses-emailer: 1</title>
-<rect x="707.83" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M709.99 230V230Q709.99 228 711.99 228H720.27Q722.27 228 722.27 230V230Z" fill="#6e7681"/>
+<rect x="141.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<path d="M178.25 230V230Q178.25 228 180.25 228H200.25Q202.25 228 202.25 230V230Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-06">
 <title>June 2026: 39 commits
@@ -382,8 +40,8 @@ Campus systems (ERP, complaints): 9
 Other org work: 9
 DVM: fest websites &amp; portals: 4
 Vitalize Health (internship): 3</title>
-<rect x="724.43" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<path d="M726.58 230V227.9Q726.58 224.9 729.58 224.9H735.86Q738.86 224.9 738.86 227.9V230Z" fill="#6e7681"/>
+<rect x="239" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<path d="M275.75 230V227.9Q275.75 224.9 278.75 224.9H296.75Q299.75 224.9 299.75 227.9V230Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-07">
 <title>July 2026: 145 commits
@@ -395,11 +53,10 @@ dsa-tracker: 18
 BITS fest backends (Oasis &amp; Apogee): 5
 Hackathons: 2
 Vitalize Health (internship): 1</title>
-<rect x="741.02" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="743.18" y="224.47" width="12.28" height="5.53" fill="#e76624"/>
-<rect x="743.18" y="222.81" width="12.28" height="0.65" fill="#d28e05"/>
-<rect x="743.18" y="220.46" width="12.28" height="2.35" fill="#eb6263"/>
-<path d="M743.18 220.46V214.05Q743.18 211.05 746.18 211.05H752.46Q755.46 211.05 755.46 214.05V220.46Z" fill="#6e7681"/>
+<rect x="336.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="373.25" y="224.47" width="24" height="5.53" fill="#e76624"/>
+<rect x="373.25" y="221.11" width="24" height="2.35" fill="#eb6263"/>
+<path d="M373.25 221.11V214.05Q373.25 211.05 376.25 211.05H394.25Q397.25 211.05 397.25 214.05V221.11Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-08">
 <title>August 2026: 144 commits
@@ -411,10 +68,9 @@ BITS fest backends (Oasis &amp; Apogee): 1
 DVM: fest websites &amp; portals: 1
 DoSOC: 1
 Private side projects: 1</title>
-<rect x="757.62" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="759.77" y="229.87" width="12.28" height="0.13" fill="#d28e05"/>
-<rect x="759.77" y="229.74" width="12.28" height="0.13" fill="#eb6263"/>
-<path d="M759.77 229.74V214.18Q759.77 211.18 762.77 211.18H769.06Q772.06 211.18 772.06 214.18V229.74Z" fill="#6e7681"/>
+<rect x="434" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="470.75" y="229.87" width="24" height="0.13" fill="#eb6263"/>
+<path d="M470.75 229.87V214.18Q470.75 211.18 473.75 211.18H491.75Q494.75 211.18 494.75 214.18V229.87Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-09">
 <title>September 2026: 135 commits
@@ -425,11 +81,11 @@ Coursework &amp; ML: 12
 Native Apple apps (Swift): 4
 Private side projects: 4
 OpsPilot (Vayu AI hackathon): 1</title>
-<rect x="774.21" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="776.37" y="229.87" width="12.28" height="0.13" fill="#e76624"/>
-<rect x="776.37" y="229.35" width="12.28" height="0.52" fill="#e24d8b"/>
-<rect x="776.37" y="224.99" width="12.28" height="4.36" fill="#eb6263"/>
-<path d="M776.37 223.99V215.36Q776.37 212.36 779.37 212.36H785.65Q788.65 212.36 788.65 215.36V223.99Z" fill="#6e7681"/>
+<rect x="531.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="568.25" y="229.87" width="24" height="0.13" fill="#e76624"/>
+<rect x="568.25" y="229.35" width="24" height="0.52" fill="#d28e05"/>
+<rect x="568.25" y="224.99" width="24" height="4.36" fill="#eb6263"/>
+<path d="M568.25 223.99V215.36Q568.25 212.36 571.25 212.36H589.25Q592.25 212.36 592.25 215.36V223.99Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-10">
 <title>October 2026: 1,480 commits
@@ -440,16 +96,17 @@ claude-tracker: 95
 Campus systems (ERP, complaints): 75
 BITS fest backends (Oasis &amp; Apogee): 23
 DVM: fest websites &amp; portals: 21</title>
-<rect x="790.81" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="792.97" y="219.59" width="12.28" height="10.41" fill="#338ced"/>
-<rect x="792.97" y="214.58" width="12.28" height="3.01" fill="#d28e05"/>
-<rect x="792.97" y="141.58" width="12.28" height="73" fill="#e24d8b"/>
-<rect x="792.97" y="65.92" width="12.28" height="73.66" fill="#0aac23"/>
-<rect x="792.97" y="61.18" width="12.28" height="2.74" fill="#eb6263"/>
-<path d="M792.97 61.18V39.61Q792.97 36.61 795.97 36.61H802.25Q805.25 36.61 805.25 39.61V61.18Z" fill="#6e7681"/>
+<rect x="629" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="665.75" y="219.59" width="24" height="10.41" fill="#338ced"/>
+<rect x="665.75" y="144.58" width="24" height="73" fill="#d28e05"/>
+<rect x="665.75" y="68.93" width="24" height="73.66" fill="#e24d8b"/>
+<rect x="665.75" y="59.13" width="24" height="7.8" fill="#0aac23"/>
+<rect x="665.75" y="44.36" width="24" height="12.77" fill="#9887ef"/>
+<rect x="665.75" y="39.62" width="24" height="2.74" fill="#eb6263"/>
+<path d="M665.75 39.62V39.61Q665.75 36.61 668.75 36.61H686.75Q689.75 36.61 689.75 39.61V39.62Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-11">
-<title>November 2026: 1,128 commits
+<title>November 2026: 1,129 commits
 Native Apple apps (Swift): 309
 DealProof (ContextCon): 263
 Campus systems (ERP, complaints): 190
@@ -460,38 +117,44 @@ dbhack: 27
 Hackathons: 16
 prox-monorepo: 8
 DVM: fest websites &amp; portals: 4
+rish-kun: 2
 claude-tracker: 1
-hushnote: 1
-rish-kun: 1</title>
-<rect x="807.4" y="34" width="16.6" height="196" fill="none" pointer-events="all"/>
-<rect x="809.56" y="229.87" width="12.28" height="0.13" fill="#338ced"/>
-<rect x="809.56" y="197.5" width="12.28" height="32.37" fill="#00a888"/>
-<rect x="809.56" y="157.13" width="12.28" height="38.38" fill="#e24d8b"/>
-<rect x="809.56" y="154.61" width="12.28" height="0.52" fill="#eb6263"/>
-<path d="M809.56 154.61V85.61Q809.56 82.61 812.56 82.61H818.84Q821.84 82.61 821.84 85.61V154.61Z" fill="#6e7681"/>
+hushnote: 1</title>
+<rect x="726.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="763.25" y="229.87" width="24" height="0.13" fill="#338ced"/>
+<rect x="763.25" y="197.5" width="24" height="32.37" fill="#00a888"/>
+<rect x="763.25" y="157.13" width="24" height="38.38" fill="#d28e05"/>
+<rect x="763.25" y="132.3" width="24" height="22.83" fill="#0aac23"/>
+<rect x="763.25" y="119.1" width="24" height="11.2" fill="#9887ef"/>
+<rect x="763.25" y="116.58" width="24" height="0.52" fill="#eb6263"/>
+<path d="M763.25 116.58V85.48Q763.25 82.48 766.25 82.48H784.25Q787.25 82.48 787.25 85.48V116.58Z" fill="#6e7681"/>
 </g>
 </g>
 <line x1="44" x2="824" y1="230.5" y2="230.5" stroke="#444c56"/>
-<text class="peak" x="799.11" y="30.61" text-anchor="middle" fill="#e6edf3" font-size="11" font-weight="600">1,480</text>
+<text class="peak" x="677.75" y="30.61" text-anchor="middle" fill="#e6edf3" font-size="11" font-weight="600">1,480</text>
+<g class="month-names">
+<text x="92.75" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Apr</text>
+<text x="190.25" y="246" fill="#9198a1" font-size="11" text-anchor="middle">May</text>
+<text x="287.75" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Jun</text>
+<text x="385.25" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Jul</text>
+<text x="482.75" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Aug</text>
+<text x="580.25" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Sep</text>
+<text x="677.75" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Oct</text>
+<text x="775.25" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Nov</text>
+</g>
 <g class="years">
-<text x="44" y="250" fill="#e6edf3" font-weight="600">2023<tspan fill="#9198a1" font-size="11" font-weight="400"> 40 commits</tspan></text>
-<line x1="243.5" x2="243.5" y1="231" y2="237" stroke="#444c56"/>
-<text x="248.15" y="250" fill="#e6edf3" font-weight="600">2024<tspan fill="#9198a1" font-size="11" font-weight="400"> 223 commits</tspan></text>
-<line x1="442.5" x2="442.5" y1="231" y2="237" stroke="#444c56"/>
-<text x="447.3" y="250" fill="#e6edf3" font-weight="600">2025<tspan fill="#9198a1" font-size="11" font-weight="400"> 1,641 commits</tspan></text>
-<line x1="641.5" x2="641.5" y1="231" y2="237" stroke="#444c56"/>
-<text x="646.45" y="250" fill="#e6edf3" font-weight="600">2026<tspan fill="#9198a1" font-size="11" font-weight="400"> 4,068 commits</tspan></text>
+<text x="44" y="266" fill="#e6edf3" font-weight="600">2026<tspan fill="#9198a1" font-size="11" font-weight="400"> 3,254 commits</tspan></text>
 </g>
 <g class="legend">
-<g class="legend-item"><rect x="44" y="266.5" width="10" height="10" rx="2" fill="#338ced"/><text x="61" y="276" fill="#e6edf3">claude-tracker<tspan fill="#9198a1" font-size="11"> 96</tspan></text></g>
-<g class="legend-item"><rect x="188.12" y="266.5" width="10" height="10" rx="2" fill="#e76624"/><text x="205.12" y="276" fill="#e6edf3">OpsPilot (Vayu AI hackathon)<tspan fill="#9198a1" font-size="11"> 51</tspan></text></g>
-<g class="legend-item"><rect x="422.48" y="266.5" width="10" height="10" rx="2" fill="#00a888"/><text x="439.48" y="276" fill="#e6edf3">DealProof (ContextCon)<tspan fill="#9198a1" font-size="11"> 263</tspan></text></g>
-<g class="legend-item"><rect x="44" y="288.5" width="10" height="10" rx="2" fill="#d28e05"/><text x="61" y="298" fill="#e6edf3">BITS fest backends (Oasis &amp; Apogee)<tspan fill="#9198a1" font-size="11"> 1,066</tspan></text></g>
-<g class="legend-item"><rect x="345.94" y="288.5" width="10" height="10" rx="2" fill="#e24d8b"/><text x="362.94" y="298" fill="#e6edf3">Native Apple apps (Swift)<tspan fill="#9198a1" font-size="11"> 891</tspan></text></g>
-<g class="legend-item"><rect x="566" y="288.5" width="10" height="10" rx="2" fill="#0aac23"/><text x="583" y="298" fill="#e6edf3">Openlane: job &amp; internship finder<tspan fill="#9198a1" font-size="11"> 579</tspan></text></g>
-<g class="legend-item"><rect x="44" y="310.5" width="10" height="10" rx="2" fill="#9887ef"/><text x="61" y="320" fill="#e6edf3">WSC finance club: web &amp; trading infra<tspan fill="#9198a1" font-size="11"> 434</tspan></text></g>
-<g class="legend-item"><rect x="337.5" y="310.5" width="10" height="10" rx="2" fill="#eb6263"/><text x="354.5" y="320" fill="#e6edf3">DVM: fest websites &amp; portals<tspan fill="#9198a1" font-size="11"> 432</tspan></text></g>
-<g class="legend-item"><rect x="579.88" y="310.5" width="10" height="10" rx="2" fill="#6e7681"/><text x="596.88" y="320" fill="#e6edf3">Other<tspan fill="#9198a1" font-size="11"> 2,160</tspan></text></g>
+<g class="legend-item"><rect x="44" y="282.5" width="10" height="10" rx="2" fill="#338ced"/><text x="61" y="292" fill="#e6edf3">claude-tracker<tspan fill="#9198a1" font-size="11"> 96</tspan></text></g>
+<g class="legend-item"><rect x="188.12" y="282.5" width="10" height="10" rx="2" fill="#e76624"/><text x="205.12" y="292" fill="#e6edf3">OpsPilot (Vayu AI hackathon)<tspan fill="#9198a1" font-size="11"> 51</tspan></text></g>
+<g class="legend-item"><rect x="422.48" y="282.5" width="10" height="10" rx="2" fill="#00a888"/><text x="439.48" y="292" fill="#e6edf3">DealProof (ContextCon)<tspan fill="#9198a1" font-size="11"> 263</tspan></text></g>
+<g class="legend-item"><rect x="44" y="304.5" width="10" height="10" rx="2" fill="#d28e05"/><text x="61" y="314" fill="#e6edf3">Native Apple apps (Swift)<tspan fill="#9198a1" font-size="11"> 887</tspan></text></g>
+<g class="legend-item"><rect x="264.06" y="304.5" width="10" height="10" rx="2" fill="#e24d8b"/><text x="281.06" y="314" fill="#e6edf3">Openlane: job &amp; internship finder<tspan fill="#9198a1" font-size="11"> 579</tspan></text></g>
+<g class="legend-item"><rect x="524.2" y="304.5" width="10" height="10" rx="2" fill="#0aac23"/><text x="541.2" y="314" fill="#e6edf3">Campus systems (ERP, complaints)<tspan fill="#9198a1" font-size="11"> 274</tspan></text></g>
+<g class="legend-item"><rect x="44" y="326.5" width="10" height="10" rx="2" fill="#9887ef"/><text x="61" y="336" fill="#e6edf3">BITS student welfare portal<tspan fill="#9198a1" font-size="11"> 220</tspan></text></g>
+<g class="legend-item"><rect x="275.58" y="326.5" width="10" height="10" rx="2" fill="#eb6263"/><text x="292.58" y="336" fill="#e6edf3">DVM: fest websites &amp; portals<tspan fill="#9198a1" font-size="11"> 164</tspan></text></g>
+<g class="legend-item"><rect x="517.96" y="326.5" width="10" height="10" rx="2" fill="#6e7681"/><text x="534.96" y="336" fill="#e6edf3">Other<tspan fill="#9198a1" font-size="11"> 720</tspan></text></g>
 </g>
-<text class="footnote" x="44" y="352" fill="#9198a1" font-size="11">Default-branch commits attributed to @rish-kun by GitHub contributor stats; private and org repos grouped by theme.</text>
+<text class="footnote" x="44" y="368" fill="#9198a1" font-size="11">Default-branch commits attributed to @rish-kun by GitHub contributor stats; private and org repos grouped by theme.</text>
 </svg>
