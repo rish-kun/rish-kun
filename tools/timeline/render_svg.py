@@ -58,6 +58,9 @@ PAD_RIGHT = 6
 PLOT_TOP = 34
 PLOT_HEIGHT = 196
 AXIS_BAND = 28  # baseline to the bottom of the year labels
+MONTH_ROW = 16  # extra band for month names on short ranges
+MONTH_ABBR = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")  # locale-free
+MONTH_LABELS_UP_TO = 18  # name every month when the chart shows at most this many
 LEGEND_ROW = 22
 LEGEND_GAP = 22  # between legend entries
 SWATCH = 10
@@ -76,6 +79,7 @@ def render_svg(
     start: str | None = None,
     *,
     highlight: Sequence[str] = (),
+    window: int | None = None,
 ) -> str:
     """Return the timeline as an SVG document for the given colour theme.
 
@@ -87,14 +91,24 @@ def render_svg(
     are drawn together as "Other" (captioned "Other (combined)" when a
     real group already has that label).
 
+    ``window`` (months, at least 1) draws only the last ``window`` months of
+    the timeline, empty ones included, and overrides ``start``: a rolling
+    window that moves forward with every refresh.
+
     Labels in ``highlight`` that have commits in the drawn range take the
     first colours, in the order given, whatever their rank; the remaining
     colours go by rank. A highlighted label with no commits is ignored.
     """
     if theme not in THEMES:
         raise ValueError(f"theme must be 'light' or 'dark', got {theme!r}")
+    if window is not None and window < 1:
+        raise ValueError(f"window must be at least 1 month, got {window!r}")
     colors = THEMES[theme]
-    months = _displayed(timeline["months"], start)
+    if window is not None:
+        months = list(timeline["months"])[-window:]
+    else:
+        months = _displayed(timeline["months"], start)
+    title = f"Commits per month, last {window} months" if window is not None else "Commits per month"
     ranked, other_total = _rank(months, highlight)
     slot_of = {label: index for index, (label, _) in enumerate(ranked)}
 
@@ -110,7 +124,9 @@ def render_svg(
     if other_total:
         has_real_other = any(group["label"] == OTHER for month in months for group in month["groups"])
         legend_entries.append((OTHER_COMBINED if has_real_other else OTHER, other_total, colors["other"]))
-    legend_top = baseline + AXIS_BAND + 18
+    month_names = 0 < len(months) <= MONTH_LABELS_UP_TO and step >= _text_width("May", 11) + 6
+    axis_extra = MONTH_ROW if month_names else 0
+    legend_top = baseline + AXIS_BAND + axis_extra + 18
     legend, legend_rows = _legend(legend_entries, plot_left, legend_top, width - PAD_RIGHT - plot_left, colors)
     footnote_y = legend_top + legend_rows * LEGEND_ROW + (10 if legend_rows else -6)
     height = math.ceil(footnote_y + 12)
@@ -128,7 +144,7 @@ def render_svg(
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
         f'viewBox="0 0 {width} {height}" role="img" aria-label={quoteattr(summary)} '
         f'font-family={quoteattr(FONT)} font-size="12">',
-        f'<text x="{plot_left}" y="14" fill="{colors["muted"]}" font-size="11">Commits per month</text>',
+        f'<text x="{plot_left}" y="14" fill="{colors["muted"]}" font-size="11">{escape(title)}</text>',
     ]
 
     # Grid: hairlines behind the bars, tick labels in the left gutter.
@@ -176,7 +192,9 @@ def render_svg(
             f'font-size="11" font-weight="600">{peak:,}</text>'
         )
 
-    out.extend(_year_axis(months, plot_left, plot_right, step, baseline, colors))
+    if month_names:
+        out.extend(_month_axis(months, plot_left, step, baseline, colors))
+    out.extend(_year_axis(months, plot_left, plot_right, step, baseline + axis_extra, colors))
     out.extend(legend)
     out.append(
         f'<text class="footnote" x="{plot_left}" y="{_n(footnote_y)}" fill="{colors["muted"]}" '
@@ -290,6 +308,22 @@ def _bar(
                 f'<rect x="{_n(x)}" y="{_n(drawn_top)}" width="{_n(width)}" height="{_n(drawn)}" fill="{fill}"/>'
             )
         bottom = top
+    return out
+
+
+def _month_axis(
+    months: list[dict[str, Any]], left: float, step: float, baseline: float, colors: dict[str, Any]
+) -> list[str]:
+    """A short month name centred under each bar (short ranges only)."""
+    out = ['<g class="month-names">']
+    for index, month in enumerate(months):
+        name = MONTH_ABBR[int(month["month"][5:7]) - 1]
+        x = left + (index + 0.5) * step
+        out.append(
+            f'<text x="{_n(x)}" y="{baseline + 16}" fill="{colors["muted"]}" font-size="11" '
+            f'text-anchor="middle">{name}</text>'
+        )
+    out.append("</g>")
     return out
 
 

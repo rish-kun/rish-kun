@@ -305,6 +305,14 @@ class CliTest(unittest.TestCase):
         for call in render.call_args_list:
             self.assertNotIn("start", call.kwargs)
 
+    def test_window_defaults_to_8_and_flag_overrides(self):
+        with mock.patch.object(cli, "render_svg", return_value="<svg/>") as render:
+            self.assertEqual(self.run_cli(), 0)
+        self.assertEqual([call.kwargs["window"] for call in render.call_args_list], [8, 8])
+        with mock.patch.object(cli, "render_svg", return_value="<svg/>") as render:
+            self.assertEqual(self.run_cli(args=["--window", "0"]), 0)
+        self.assertEqual([call.kwargs["window"] for call in render.call_args_list], [None, None])
+
     def test_highlight_passed_to_both_renders(self):
         with mock.patch.object(cli, "render_svg", return_value="<svg/>") as render:
             self.assertEqual(self.run_cli(), 0)

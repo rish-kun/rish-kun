@@ -202,6 +202,45 @@ class RenderSvgTest(unittest.TestCase):
         self.assertEqual(len(months), 42)
         self.assertEqual(legend_labels(root), ["old", "new"])
 
+    def test_window_draws_only_the_last_n_months(self):
+        data = timeline(
+            "2024-01",
+            "2024-12",
+            {"2024-02": [("old", 50)], "2024-06": [("new", 3)], "2024-12": [("new", 1)]},
+        )
+        root = ET.fromstring(render_svg(data, "light", window=8))
+        months = [el.get("data-month") for el in classed(root, "month")]
+        self.assertEqual(months, [f"2024-{m:02d}" for m in range(5, 13)])
+        # Legend totals count only the drawn months.
+        self.assertEqual(legend_labels(root), ["new"])
+        self.assertIn("last 8 months", ET.tostring(root, encoding="unicode"))
+
+    def test_short_range_names_every_month(self):
+        data = timeline("2024-01", "2024-12", {"2024-06": [("a", 3)]})
+        root = ET.fromstring(render_svg(data, "light", window=8))
+        names = [el.text for el in classed(root, "month-names")[0]]
+        self.assertEqual(names, ["May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])
+
+    def test_long_range_has_no_month_names(self):
+        data = timeline("2021-01", "2024-06", {"2021-02": [("old", 9)], "2024-03": [("new", 6)]})
+        root = ET.fromstring(render_svg(data, "light", start="2021-01"))
+        self.assertEqual(classed(root, "month-names"), [])
+
+    def test_window_overrides_start_and_keeps_empty_months(self):
+        data = timeline("2024-01", "2024-06", {"2024-01": [("a", 2)]})
+        root = ET.fromstring(render_svg(data, "light", start="2024-01", window=3))
+        months = [el.get("data-month") for el in classed(root, "month")]
+        self.assertEqual(months, ["2024-04", "2024-05", "2024-06"])
+
+    def test_window_longer_than_data_draws_everything(self):
+        data = timeline("2024-01", "2024-03", {"2024-02": [("a", 2)]})
+        root = ET.fromstring(render_svg(data, "light", window=8))
+        self.assertEqual(len(classed(root, "month")), 3)
+
+    def test_window_must_be_positive(self):
+        with self.assertRaises(ValueError):
+            render_svg(SAMPLE, "light", window=0)
+
     def test_bar_titles_list_month_and_groups(self):
         root = ET.fromstring(render_svg(SAMPLE, "light"))
         bar = next(el for el in classed(root, "month") if el.get("data-month") == "2024-11")

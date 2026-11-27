@@ -2,7 +2,7 @@
 
     python3 -m timeline --out-dir PATH [--groups-file PATH] [--require-rules]
                         [--login rish-kun] [--expect-login rish-kun] [--start 2020-01]
-                        [--highlight "label,label"] [--allow-drop]
+                        [--highlight "label,label"] [--window 8] [--allow-drop]
 
 The token comes from ``TIMELINE_TOKEN``, then ``GH_TOKEN``, then
 ``GITHUB_TOKEN``. Output lands in public CI logs, so errors print only a fixed
@@ -76,8 +76,8 @@ def main(argv: Sequence[str] | None = None, environ: Mapping[str, str] | None = 
         assert_public_safe(timeline, repos, rules, args.login)
         contents = {
             "json": json.dumps(timeline, indent=2, sort_keys=False, ensure_ascii=False) + "\n",
-            "light": render_svg(timeline, "light", highlight=args.highlight),
-            "dark": render_svg(timeline, "dark", highlight=args.highlight),
+            "light": render_svg(timeline, "light", highlight=args.highlight, window=args.window or None),
+            "dark": render_svg(timeline, "dark", highlight=args.highlight, window=args.window or None),
         }
     except FetchError as err:
         return _fail(1, f"fetch failed: {err}")
@@ -134,12 +134,24 @@ def _parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--start", default="2020-01", type=_month, help="first month in timeline.json (YYYY-MM)")
     parser.add_argument(
+        "--window",
+        default=8,
+        type=_window,
+        help="months the chart shows, ending at the latest month (rolling); 0 draws the full range",
+    )
+    parser.add_argument(
         "--highlight",
         default=DEFAULT_HIGHLIGHT,
         type=_labels,
         help="comma-separated labels that always get a colour in the chart, in this order",
     )
     return parser
+
+
+def _window(value: str) -> int:
+    if not re.fullmatch(r"[0-9]{1,3}", value):
+        raise argparse.ArgumentTypeError("expected a whole number of months (0 for the full range)")
+    return int(value)
 
 
 def _labels(value: str) -> list[str]:
