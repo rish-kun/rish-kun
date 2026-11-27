@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="380" viewBox="0 0 830 380" role="img" aria-label="Commits per month from April 2026 to November 2026: 3,254 in total." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="380" viewBox="0 0 830 380" role="img" aria-label="Commits per month from April 2026 to November 2026: 3,257 in total." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
 <text x="44" y="14" fill="#9198a1" font-size="11">Commits per month, last 8 months</text>
 <g class="grid">
 <line x1="44" x2="824" y1="165.5" y2="165.5" stroke="#262c34"/>
@@ -106,7 +106,7 @@ DVM: fest websites &amp; portals: 21</title>
 <path d="M665.75 39.62V39.61Q665.75 36.61 668.75 36.61H686.75Q689.75 36.61 689.75 39.61V39.62Z" fill="#6e7681"/>
 </g>
 <g class="month" data-month="2026-11">
-<title>November 2026: 1,129 commits
+<title>November 2026: 1,132 commits
 Native Apple apps (Swift): 309
 DealProof (ContextCon): 263
 Campus systems (ERP, complaints): 190
@@ -116,8 +116,8 @@ Coding-agent research: 63
 dbhack: 27
 Hackathons: 16
 prox-monorepo: 8
+rish-kun: 5
 DVM: fest websites &amp; portals: 4
-rish-kun: 2
 claude-tracker: 1
 hushnote: 1</title>
 <rect x="726.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
@@ -127,7 +127,7 @@ hushnote: 1</title>
 <rect x="763.25" y="132.3" width="24" height="22.83" fill="#0aac23"/>
 <rect x="763.25" y="119.1" width="24" height="11.2" fill="#9887ef"/>
 <rect x="763.25" y="116.58" width="24" height="0.52" fill="#eb6263"/>
-<path d="M763.25 116.58V85.48Q763.25 82.48 766.25 82.48H784.25Q787.25 82.48 787.25 85.48V116.58Z" fill="#6e7681"/>
+<path d="M763.25 116.58V85.09Q763.25 82.09 766.25 82.09H784.25Q787.25 82.09 787.25 85.09V116.58Z" fill="#6e7681"/>
 </g>
 </g>
 <line x1="44" x2="824" y1="230.5" y2="230.5" stroke="#444c56"/>
@@ -143,7 +143,7 @@ hushnote: 1</title>
 <text x="775.25" y="246" fill="#9198a1" font-size="11" text-anchor="middle">Nov</text>
 </g>
 <g class="years">
-<text x="44" y="266" fill="#e6edf3" font-weight="600">2026<tspan fill="#9198a1" font-size="11" font-weight="400"> 3,254 commits</tspan></text>
+<text x="44" y="266" fill="#e6edf3" font-weight="600">2026<tspan fill="#9198a1" font-size="11" font-weight="400"> 3,257 commits</tspan></text>
 </g>
 <g class="legend">
 <g class="legend-item"><rect x="44" y="282.5" width="10" height="10" rx="2" fill="#338ced"/><text x="61" y="292" fill="#e6edf3">claude-tracker<tspan fill="#9198a1" font-size="11"> 96</tspan></text></g>
@@ -154,7 +154,7 @@ hushnote: 1</title>
 <g class="legend-item"><rect x="524.2" y="304.5" width="10" height="10" rx="2" fill="#0aac23"/><text x="541.2" y="314" fill="#e6edf3">Campus systems (ERP, complaints)<tspan fill="#9198a1" font-size="11"> 274</tspan></text></g>
 <g class="legend-item"><rect x="44" y="326.5" width="10" height="10" rx="2" fill="#9887ef"/><text x="61" y="336" fill="#e6edf3">BITS student welfare portal<tspan fill="#9198a1" font-size="11"> 220</tspan></text></g>
 <g class="legend-item"><rect x="275.58" y="326.5" width="10" height="10" rx="2" fill="#eb6263"/><text x="292.58" y="336" fill="#e6edf3">DVM: fest websites &amp; portals<tspan fill="#9198a1" font-size="11"> 164</tspan></text></g>
-<g class="legend-item"><rect x="517.96" y="326.5" width="10" height="10" rx="2" fill="#6e7681"/><text x="534.96" y="336" fill="#e6edf3">Other<tspan fill="#9198a1" font-size="11"> 720</tspan></text></g>
+<g class="legend-item"><rect x="517.96" y="326.5" width="10" height="10" rx="2" fill="#6e7681"/><text x="534.96" y="336" fill="#e6edf3">Other<tspan fill="#9198a1" font-size="11"> 723</tspan></text></g>
 </g>
 <text class="footnote" x="44" y="368" fill="#9198a1" font-size="11">Default-branch commits attributed to @rish-kun by GitHub contributor stats; private and org repos grouped by theme.</text>
 </svg>

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T22:59:04Z",
+  "generatedAt": "2026-11-27T23:17:35Z",
   "login": "rish-kun",
   "months": [
     {
@@ -1332,16 +1332,15 @@
           "url": "https://github.com/rish-kun/alphastream"
         },
         {
+          "label": "Coding-agent research",
+          "commits": 4,
+          "public": false,
+          "description": "Agent harnesses and SWE-agent experiments."
+        },
+        {
           "label": "Other org work",
           "commits": 4,
           "public": false
-        },
-        {
-          "label": "amux",
-          "commits": 4,
-          "public": true,
-          "url": "https://github.com/rish-kun/amux",
-          "description": "amux - An agent Multiplexer"
         },
         {
           "label": "Campus systems (ERP, complaints)",
@@ -1394,11 +1393,10 @@
           "public": false
         },
         {
-          "label": "amux",
+          "label": "Coding-agent research",
           "commits": 13,
-          "public": true,
-          "url": "https://github.com/rish-kun/amux",
-          "description": "amux - An agent Multiplexer"
+          "public": false,
+          "description": "Agent harnesses and SWE-agent experiments."
         },
         {
           "label": "WSC finance club: web & trading infra",
@@ -1560,7 +1558,8 @@
           "label": "semantic-cache",
           "commits": 29,
           "public": true,
-          "url": "https://github.com/rish-kun/semantic-cache"
+          "url": "https://github.com/rish-kun/semantic-cache",
+          "description": "In-memory semantic cache for LLM responses in C++20: SIMD vector search, cost-aware eviction, checksummed snapshots"
         },
         {
           "label": "Private side projects",
@@ -1608,7 +1607,8 @@
           "label": "hushnote",
           "commits": 86,
           "public": true,
-          "url": "https://github.com/rish-kun/hushnote"
+          "url": "https://github.com/rish-kun/hushnote",
+          "description": "Local-first meeting notebook for Apple Silicon: on-device transcription and speaker labels, summaries cited to the transcript"
         },
         {
           "label": "Hackathons",
@@ -1626,7 +1626,8 @@
           "label": "semantic-cache",
           "commits": 2,
           "public": true,
-          "url": "https://github.com/rish-kun/semantic-cache"
+          "url": "https://github.com/rish-kun/semantic-cache",
+          "description": "In-memory semantic cache for LLM responses in C++20: SIMD vector search, cost-aware eviction, checksummed snapshots"
         },
         {
           "label": "BITS fest backends (Oasis & Apogee)",
@@ -1755,7 +1756,7 @@
     },
     {
       "month": "2026-11",
-      "total": 1129,
+      "total": 1132,
       "groups": [
         {
           "label": "Native Apple apps (Swift)",
@@ -1814,18 +1815,18 @@
           "description": "prox: personal fork of CLIProxyAPI with its management panel (quota forecast, prioritised routing)"
         },
         {
+          "label": "rish-kun",
+          "commits": 5,
+          "public": true,
+          "url": "https://github.com/rish-kun/rish-kun",
+          "description": "Profile README with a weekly commit timeline"
+        },
+        {
           "label": "DVM: fest websites & portals",
           "commits": 4,
           "public": true,
           "url": "https://github.com/dvm-bitspilani",
           "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
-        },
-        {
-          "label": "rish-kun",
-          "commits": 2,
-          "public": true,
-          "url": "https://github.com/rish-kun/rish-kun",
-          "description": "Profile README with a weekly commit timeline"
         },
         {
           "label": "claude-tracker",
@@ -1838,7 +1839,8 @@
           "label": "hushnote",
           "commits": 1,
           "public": true,
-          "url": "https://github.com/rish-kun/hushnote"
+          "url": "https://github.com/rish-kun/hushnote",
+          "description": "Local-first meeting notebook for Apple Silicon: on-device transcription and speaker labels, summaries cited to the transcript"
         }
       ]
     }
