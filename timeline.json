@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:17:35Z",
+  "generatedAt": "2026-11-30T13:56:20Z",
   "login": "rish-kun",
   "months": [
     {
@@ -1756,7 +1756,7 @@
     },
     {
       "month": "2026-11",
-      "total": 1132,
+      "total": 1208,
       "groups": [
         {
           "label": "Native Apple apps (Swift)",
@@ -1773,7 +1773,7 @@
         },
         {
           "label": "Campus systems (ERP, complaints)",
-          "commits": 190,
+          "commits": 198,
           "public": false,
           "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
         },
@@ -1788,6 +1788,13 @@
           "commits": 101,
           "public": false,
           "description": "Redesign of the student welfare division portal: React frontend, Go API."
+        },
+        {
+          "label": "rish-kun.github.io",
+          "commits": 67,
+          "public": true,
+          "url": "https://github.com/rish-kun/rish-kun.github.io",
+          "description": "My portfolio website"
         },
         {
           "label": "Coding-agent research",
@@ -1816,7 +1823,7 @@
         },
         {
           "label": "rish-kun",
-          "commits": 5,
+          "commits": 6,
           "public": true,
           "url": "https://github.com/rish-kun/rish-kun",
           "description": "Profile README with a weekly commit timeline"
