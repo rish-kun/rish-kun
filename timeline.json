@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:56:20Z",
+  "generatedAt": "2026-12-07T13:48:25Z",
   "login": "rish-kun",
   "months": [
     {
@@ -1756,11 +1756,11 @@
     },
     {
       "month": "2026-11",
-      "total": 1208,
+      "total": 1987,
       "groups": [
         {
           "label": "Native Apple apps (Swift)",
-          "commits": 309,
+          "commits": 1029,
           "public": false,
           "description": "Personal iOS and macOS apps in SwiftUI."
         },
@@ -1773,7 +1773,7 @@
         },
         {
           "label": "Campus systems (ERP, complaints)",
-          "commits": 198,
+          "commits": 235,
           "public": false,
           "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
         },
@@ -1791,7 +1791,7 @@
         },
         {
           "label": "rish-kun.github.io",
-          "commits": 67,
+          "commits": 89,
           "public": true,
           "url": "https://github.com/rish-kun/rish-kun.github.io",
           "description": "My portfolio website"
@@ -1848,6 +1848,19 @@
           "public": true,
           "url": "https://github.com/rish-kun/hushnote",
           "description": "Local-first meeting notebook for Apple Silicon: on-device transcription and speaker labels, summaries cited to the transcript"
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "total": 12,
+      "groups": [
+        {
+          "label": "study-notes",
+          "commits": 12,
+          "public": true,
+          "url": "https://github.com/rish-kun/study-notes",
+          "description": "Offline study notes per subject, the study-notes-site skill, and the GitHub Pages site"
         }
       ]
     }

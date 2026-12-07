@@ -1,28 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="380" viewBox="0 0 830 380" role="img" aria-label="Commits per month from April 2026 to November 2026: 3,333 in total." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="380" viewBox="0 0 830 380" role="img" aria-label="Commits per month from May 2026 to December 2026: 3,955 in total." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12">
 <text x="44" y="14" fill="#59636e" font-size="11">Commits per month, last 8 months</text>
 <g class="grid">
-<line x1="44" x2="824" y1="165.5" y2="165.5" stroke="#e4e8ec"/>
-<line x1="44" x2="824" y1="99.5" y2="99.5" stroke="#e4e8ec"/>
+<line x1="44" x2="824" y1="181.5" y2="181.5" stroke="#e4e8ec"/>
+<line x1="44" x2="824" y1="132.5" y2="132.5" stroke="#e4e8ec"/>
+<line x1="44" x2="824" y1="83.5" y2="83.5" stroke="#e4e8ec"/>
 <line x1="44" x2="824" y1="34.5" y2="34.5" stroke="#e4e8ec"/>
 <text x="36" y="234" text-anchor="end" fill="#59636e" font-size="11">0</text>
-<text x="36" y="168.67" text-anchor="end" fill="#59636e" font-size="11">500</text>
-<text x="36" y="103.33" text-anchor="end" fill="#59636e" font-size="11">1,000</text>
-<text x="36" y="38" text-anchor="end" fill="#59636e" font-size="11">1,500</text>
+<text x="36" y="185" text-anchor="end" fill="#59636e" font-size="11">500</text>
+<text x="36" y="136" text-anchor="end" fill="#59636e" font-size="11">1,000</text>
+<text x="36" y="87" text-anchor="end" fill="#59636e" font-size="11">1,500</text>
+<text x="36" y="38" text-anchor="end" fill="#59636e" font-size="11">2,000</text>
 </g>
 <g class="bars">
-<g class="month" data-month="2026-04">
-<title>April 2026: 169 commits
-BITS fest backends (Oasis &amp; Apogee): 83
-DVM: fest websites &amp; portals: 74
-BITS student welfare portal: 6
-Other org work: 3
-WSC finance club: web &amp; trading infra: 2
-Vitalize Health (internship): 1</title>
-<rect x="44" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<rect x="80.75" y="229.22" width="24" height="0.78" fill="#6a4ce2"/>
-<rect x="80.75" y="220.55" width="24" height="8.67" fill="#ec4647"/>
-<path d="M80.75 219.55V210.92Q80.75 207.92 83.75 207.92H101.75Q104.75 207.92 104.75 210.92V219.55Z" fill="#a3acb6"/>
-</g>
 <g class="month" data-month="2026-05">
 <title>May 2026: 13 commits
 Private side projects: 7
@@ -30,8 +19,8 @@ Vitalize Health (internship): 3
 DVM: fest websites &amp; portals: 1
 Other org work: 1
 ses-emailer: 1</title>
-<rect x="141.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<path d="M178.25 230V230Q178.25 228 180.25 228H200.25Q202.25 228 202.25 230V230Z" fill="#a3acb6"/>
+<rect x="44" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<path d="M80.75 230V230Q80.75 228 82.75 228H102.75Q104.75 228 104.75 230V230Z" fill="#a3acb6"/>
 </g>
 <g class="month" data-month="2026-06">
 <title>June 2026: 39 commits
@@ -40,8 +29,8 @@ Campus systems (ERP, complaints): 9
 Other org work: 9
 DVM: fest websites &amp; portals: 4
 Vitalize Health (internship): 3</title>
-<rect x="239" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<path d="M275.75 230V227.9Q275.75 224.9 278.75 224.9H296.75Q299.75 224.9 299.75 227.9V230Z" fill="#a3acb6"/>
+<rect x="141.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<path d="M178.25 230V229.18Q178.25 226.18 181.25 226.18H199.25Q202.25 226.18 202.25 229.18V230Z" fill="#a3acb6"/>
 </g>
 <g class="month" data-month="2026-07">
 <title>July 2026: 145 commits
@@ -53,10 +42,9 @@ dsa-tracker: 18
 BITS fest backends (Oasis &amp; Apogee): 5
 Hackathons: 2
 Vitalize Health (internship): 1</title>
-<rect x="336.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<rect x="373.25" y="224.47" width="24" height="5.53" fill="#f47230"/>
-<rect x="373.25" y="221.11" width="24" height="2.35" fill="#ec4647"/>
-<path d="M373.25 221.11V214.05Q373.25 211.05 376.25 211.05H394.25Q397.25 211.05 397.25 214.05V221.11Z" fill="#a3acb6"/>
+<rect x="239" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="275.75" y="226.1" width="24" height="3.9" fill="#f47230"/>
+<path d="M275.75 225.1V218.79Q275.75 215.79 278.75 215.79H296.75Q299.75 215.79 299.75 218.79V225.1Z" fill="#a3acb6"/>
 </g>
 <g class="month" data-month="2026-08">
 <title>August 2026: 144 commits
@@ -68,9 +56,8 @@ BITS fest backends (Oasis &amp; Apogee): 1
 DVM: fest websites &amp; portals: 1
 DoSOC: 1
 Private side projects: 1</title>
-<rect x="434" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<rect x="470.75" y="229.87" width="24" height="0.13" fill="#ec4647"/>
-<path d="M470.75 229.87V214.18Q470.75 211.18 473.75 211.18H491.75Q494.75 211.18 494.75 214.18V229.87Z" fill="#a3acb6"/>
+<rect x="336.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<path d="M373.25 230V218.89Q373.25 215.89 376.25 215.89H394.25Q397.25 215.89 397.25 218.89V230Z" fill="#a3acb6"/>
 </g>
 <g class="month" data-month="2026-09">
 <title>September 2026: 135 commits
@@ -81,11 +68,11 @@ Coursework &amp; ML: 12
 Native Apple apps (Swift): 4
 Private side projects: 4
 OpsPilot (Vayu AI hackathon): 1</title>
-<rect x="531.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<rect x="568.25" y="229.87" width="24" height="0.13" fill="#f47230"/>
-<rect x="568.25" y="229.35" width="24" height="0.52" fill="#f2a600"/>
-<rect x="568.25" y="224.99" width="24" height="4.36" fill="#ec4647"/>
-<path d="M568.25 223.99V215.36Q568.25 212.36 571.25 212.36H589.25Q592.25 212.36 592.25 215.36V223.99Z" fill="#a3acb6"/>
+<rect x="434" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="470.75" y="229.9" width="24" height="0.1" fill="#f47230"/>
+<rect x="470.75" y="229.51" width="24" height="0.39" fill="#f2a600"/>
+<rect x="470.75" y="228.33" width="24" height="1.18" fill="#ec4647"/>
+<path d="M470.75 228.33V219.77Q470.75 216.77 473.75 216.77H491.75Q494.75 216.77 494.75 219.77V228.33Z" fill="#a3acb6"/>
 </g>
 <g class="month" data-month="2026-10">
 <title>October 2026: 1,480 commits
@@ -96,23 +83,22 @@ claude-tracker: 95
 Campus systems (ERP, complaints): 75
 BITS fest backends (Oasis &amp; Apogee): 23
 DVM: fest websites &amp; portals: 21</title>
-<rect x="629" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<rect x="665.75" y="219.59" width="24" height="10.41" fill="#257de0"/>
-<rect x="665.75" y="144.58" width="24" height="73" fill="#f2a600"/>
-<rect x="665.75" y="68.93" width="24" height="73.66" fill="#ee7fac"/>
-<rect x="665.75" y="59.13" width="24" height="7.8" fill="#008a17"/>
-<rect x="665.75" y="44.36" width="24" height="12.77" fill="#6a4ce2"/>
-<rect x="665.75" y="39.62" width="24" height="2.74" fill="#ec4647"/>
-<path d="M665.75 39.62V39.61Q665.75 36.61 668.75 36.61H686.75Q689.75 36.61 689.75 39.61V39.62Z" fill="#a3acb6"/>
+<rect x="531.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="568.25" y="222.69" width="24" height="7.31" fill="#257de0"/>
+<rect x="568.25" y="166.44" width="24" height="54.25" fill="#f2a600"/>
+<rect x="568.25" y="109.7" width="24" height="54.74" fill="#ee7fac"/>
+<rect x="568.25" y="102.35" width="24" height="5.35" fill="#008a17"/>
+<rect x="568.25" y="91.27" width="24" height="9.07" fill="#6a4ce2"/>
+<path d="M568.25 89.27V87.96Q568.25 84.96 571.25 84.96H589.25Q592.25 84.96 592.25 87.96V89.27Z" fill="#a3acb6"/>
 </g>
 <g class="month" data-month="2026-11">
-<title>November 2026: 1,208 commits
-Native Apple apps (Swift): 309
+<title>November 2026: 1,987 commits
+Native Apple apps (Swift): 1,029
 DealProof (ContextCon): 263
-Campus systems (ERP, complaints): 198
+Campus systems (ERP, complaints): 235
 Coursework &amp; ML: 144
 BITS student welfare portal: 101
-rish-kun.github.io: 67
+rish-kun.github.io: 89
 Coding-agent research: 63
 dbhack: 27
 Hackathons: 16
@@ -121,41 +107,47 @@ rish-kun: 6
 DVM: fest websites &amp; portals: 4
 claude-tracker: 1
 hushnote: 1</title>
+<rect x="629" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
+<rect x="665.75" y="229.9" width="24" height="0.1" fill="#257de0"/>
+<rect x="665.75" y="206.13" width="24" height="23.77" fill="#00b894"/>
+<rect x="665.75" y="105.29" width="24" height="98.84" fill="#f2a600"/>
+<rect x="665.75" y="82.26" width="24" height="21.03" fill="#008a17"/>
+<rect x="665.75" y="72.36" width="24" height="7.9" fill="#6a4ce2"/>
+<rect x="665.75" y="58.25" width="24" height="12.11" fill="#ec4647"/>
+<path d="M665.75 56.25V38.27Q665.75 35.27 668.75 35.27H686.75Q689.75 35.27 689.75 38.27V56.25Z" fill="#a3acb6"/>
+</g>
+<g class="month" data-month="2026-12">
+<title>December 2026: 12 commits
+study-notes: 12</title>
 <rect x="726.5" y="34" width="97.5" height="196" fill="none" pointer-events="all"/>
-<rect x="763.25" y="229.87" width="24" height="0.13" fill="#257de0"/>
-<rect x="763.25" y="197.5" width="24" height="32.37" fill="#00b894"/>
-<rect x="763.25" y="157.13" width="24" height="38.38" fill="#f2a600"/>
-<rect x="763.25" y="131.26" width="24" height="23.87" fill="#008a17"/>
-<rect x="763.25" y="118.06" width="24" height="11.2" fill="#6a4ce2"/>
-<rect x="763.25" y="115.54" width="24" height="0.52" fill="#ec4647"/>
-<path d="M763.25 115.54V75.15Q763.25 72.15 766.25 72.15H784.25Q787.25 72.15 787.25 75.15V115.54Z" fill="#a3acb6"/>
+<path d="M763.25 230V230Q763.25 228 765.25 228H785.25Q787.25 228 787.25 230V230Z" fill="#a3acb6"/>
 </g>
 </g>
 <line x1="44" x2="824" y1="230.5" y2="230.5" stroke="#c5ccd3"/>
-<text class="peak" x="677.75" y="30.61" text-anchor="middle" fill="#1f2328" font-size="11" font-weight="600">1,480</text>
+<text class="peak" x="677.75" y="29.27" text-anchor="middle" fill="#1f2328" font-size="11" font-weight="600">1,987</text>
 <g class="month-names">
-<text x="92.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Apr</text>
-<text x="190.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">May</text>
-<text x="287.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Jun</text>
-<text x="385.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Jul</text>
-<text x="482.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Aug</text>
-<text x="580.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Sep</text>
-<text x="677.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Oct</text>
-<text x="775.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Nov</text>
+<text x="92.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">May</text>
+<text x="190.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Jun</text>
+<text x="287.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Jul</text>
+<text x="385.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Aug</text>
+<text x="482.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Sep</text>
+<text x="580.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Oct</text>
+<text x="677.75" y="246" fill="#59636e" font-size="11" text-anchor="middle">Nov</text>
+<text x="775.25" y="246" fill="#59636e" font-size="11" text-anchor="middle">Dec</text>
 </g>
 <g class="years">
-<text x="44" y="266" fill="#1f2328" font-weight="600">2026<tspan fill="#59636e" font-size="11" font-weight="400"> 3,333 commits</tspan></text>
+<text x="44" y="266" fill="#1f2328" font-weight="600">2026<tspan fill="#59636e" font-size="11" font-weight="400"> 3,955 commits</tspan></text>
 </g>
 <g class="legend">
 <g class="legend-item"><rect x="44" y="282.5" width="10" height="10" rx="2" fill="#257de0"/><text x="61" y="292" fill="#1f2328">claude-tracker<tspan fill="#59636e" font-size="11"> 96</tspan></text></g>
 <g class="legend-item"><rect x="188.12" y="282.5" width="10" height="10" rx="2" fill="#f47230"/><text x="205.12" y="292" fill="#1f2328">OpsPilot (Vayu AI hackathon)<tspan fill="#59636e" font-size="11"> 51</tspan></text></g>
 <g class="legend-item"><rect x="422.48" y="282.5" width="10" height="10" rx="2" fill="#00b894"/><text x="439.48" y="292" fill="#1f2328">DealProof (ContextCon)<tspan fill="#59636e" font-size="11"> 263</tspan></text></g>
-<g class="legend-item"><rect x="44" y="304.5" width="10" height="10" rx="2" fill="#f2a600"/><text x="61" y="314" fill="#1f2328">Native Apple apps (Swift)<tspan fill="#59636e" font-size="11"> 887</tspan></text></g>
-<g class="legend-item"><rect x="264.06" y="304.5" width="10" height="10" rx="2" fill="#ee7fac"/><text x="281.06" y="314" fill="#1f2328">Openlane: job &amp; internship finder<tspan fill="#59636e" font-size="11"> 579</tspan></text></g>
-<g class="legend-item"><rect x="524.2" y="304.5" width="10" height="10" rx="2" fill="#008a17"/><text x="541.2" y="314" fill="#1f2328">Campus systems (ERP, complaints)<tspan fill="#59636e" font-size="11"> 282</tspan></text></g>
-<g class="legend-item"><rect x="44" y="326.5" width="10" height="10" rx="2" fill="#6a4ce2"/><text x="61" y="336" fill="#1f2328">BITS student welfare portal<tspan fill="#59636e" font-size="11"> 220</tspan></text></g>
-<g class="legend-item"><rect x="275.58" y="326.5" width="10" height="10" rx="2" fill="#ec4647"/><text x="292.58" y="336" fill="#1f2328">DVM: fest websites &amp; portals<tspan fill="#59636e" font-size="11"> 164</tspan></text></g>
-<g class="legend-item"><rect x="517.96" y="326.5" width="10" height="10" rx="2" fill="#a3acb6"/><text x="534.96" y="336" fill="#1f2328">Other<tspan fill="#59636e" font-size="11"> 791</tspan></text></g>
+<g class="legend-item"><rect x="44" y="304.5" width="10" height="10" rx="2" fill="#f2a600"/><text x="61" y="314" fill="#1f2328">Native Apple apps (Swift)<tspan fill="#59636e" font-size="11"> 1,607</tspan></text></g>
+<g class="legend-item"><rect x="274.18" y="304.5" width="10" height="10" rx="2" fill="#ee7fac"/><text x="291.18" y="314" fill="#1f2328">Openlane: job &amp; internship finder<tspan fill="#59636e" font-size="11"> 579</tspan></text></g>
+<g class="legend-item"><rect x="534.32" y="304.5" width="10" height="10" rx="2" fill="#008a17"/><text x="551.32" y="314" fill="#1f2328">Campus systems (ERP, complaints)<tspan fill="#59636e" font-size="11"> 319</tspan></text></g>
+<g class="legend-item"><rect x="44" y="326.5" width="10" height="10" rx="2" fill="#6a4ce2"/><text x="61" y="336" fill="#1f2328">BITS student welfare portal<tspan fill="#59636e" font-size="11"> 214</tspan></text></g>
+<g class="legend-item"><rect x="275.58" y="326.5" width="10" height="10" rx="2" fill="#ec4647"/><text x="292.58" y="336" fill="#1f2328">Coursework &amp; ML<tspan fill="#59636e" font-size="11"> 156</tspan></text></g>
+<g class="legend-item"><rect x="449.56" y="326.5" width="10" height="10" rx="2" fill="#a3acb6"/><text x="466.56" y="336" fill="#1f2328">Other<tspan fill="#59636e" font-size="11"> 670</tspan></text></g>
 </g>
 <text class="footnote" x="44" y="368" fill="#59636e" font-size="11">Default-branch commits attributed to @rish-kun by GitHub contributor stats; private and org repos grouped by theme.</text>
 </svg>
