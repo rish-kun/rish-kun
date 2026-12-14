@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:48:25Z",
+  "generatedAt": "2026-12-14T19:36:51Z",
   "login": "rish-kun",
   "months": [
     {
@@ -1756,11 +1756,11 @@
     },
     {
       "month": "2026-11",
-      "total": 1987,
+      "total": 2123,
       "groups": [
         {
           "label": "Native Apple apps (Swift)",
-          "commits": 1029,
+          "commits": 1051,
           "public": false,
           "description": "Personal iOS and macOS apps in SwiftUI."
         },
@@ -1773,7 +1773,7 @@
         },
         {
           "label": "Campus systems (ERP, complaints)",
-          "commits": 235,
+          "commits": 236,
           "public": false,
           "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
         },
@@ -1782,6 +1782,13 @@
           "commits": 144,
           "public": false,
           "description": "University coursework, ML challenges and labs."
+        },
+        {
+          "label": "Inlay",
+          "commits": 113,
+          "public": true,
+          "url": "https://github.com/rish-kun/Inlay",
+          "description": "Free, open-source screenshot app for Mac: area, window and scrolling screenshots, annotation, blur, OCR, backdrops and pinning. A lightweight app that AI agents (Claude Code, Codex, Gemini CLI) can use too."
         },
         {
           "label": "BITS student welfare portal",
@@ -1853,14 +1860,33 @@
     },
     {
       "month": "2026-12",
-      "total": 12,
+      "total": 210,
       "groups": [
         {
+          "label": "Inlay",
+          "commits": 75,
+          "public": true,
+          "url": "https://github.com/rish-kun/Inlay",
+          "description": "Free, open-source screenshot app for Mac: area, window and scrolling screenshots, annotation, blur, OCR, backdrops and pinning. A lightweight app that AI agents (Claude Code, Codex, Gemini CLI) can use too."
+        },
+        {
+          "label": "Native Apple apps (Swift)",
+          "commits": 75,
+          "public": false,
+          "description": "Personal iOS and macOS apps in SwiftUI."
+        },
+        {
           "label": "study-notes",
-          "commits": 12,
+          "commits": 56,
           "public": true,
           "url": "https://github.com/rish-kun/study-notes",
           "description": "Offline study notes per subject, the study-notes-site skill, and the GitHub Pages site"
+        },
+        {
+          "label": "Campus systems (ERP, complaints)",
+          "commits": 4,
+          "public": false,
+          "description": "Internal BITS Pilani systems: student services ERP and a complaints workflow."
         }
       ]
     }
