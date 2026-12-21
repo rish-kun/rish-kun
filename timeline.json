@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:36:51Z",
+  "generatedAt": "2026-12-21T10:49:38Z",
   "login": "rish-kun",
   "months": [
     {
@@ -1860,11 +1860,16 @@
     },
     {
       "month": "2026-12",
-      "total": 210,
+      "total": 949,
       "groups": [
         {
+          "label": "Private side projects",
+          "commits": 730,
+          "public": false
+        },
+        {
           "label": "Inlay",
-          "commits": 75,
+          "commits": 84,
           "public": true,
           "url": "https://github.com/rish-kun/Inlay",
           "description": "Free, open-source screenshot app for Mac: area, window and scrolling screenshots, annotation, blur, OCR, backdrops and pinning. A lightweight app that AI agents (Claude Code, Codex, Gemini CLI) can use too."
