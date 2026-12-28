@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:49:38Z",
+  "generatedAt": "2026-12-28T11:51:06Z",
   "login": "rish-kun",
   "months": [
     {
@@ -1756,7 +1756,7 @@
     },
     {
       "month": "2026-11",
-      "total": 2123,
+      "total": 2128,
       "groups": [
         {
           "label": "Native Apple apps (Swift)",
@@ -1822,11 +1822,9 @@
           "description": "Weekend builds for hackathons and online assessments."
         },
         {
-          "label": "prox-monorepo",
-          "commits": 8,
-          "public": true,
-          "url": "https://github.com/rish-kun/prox-monorepo",
-          "description": "prox: personal fork of CLIProxyAPI with its management panel (quota forecast, prioritised routing)"
+          "label": "Private side projects",
+          "commits": 13,
+          "public": false
         },
         {
           "label": "rish-kun",
@@ -1860,12 +1858,31 @@
     },
     {
       "month": "2026-12",
-      "total": 949,
+      "total": 2314,
       "groups": [
         {
           "label": "Private side projects",
-          "commits": 730,
+          "commits": 1043,
           "public": false
+        },
+        {
+          "label": "Modo (startup)",
+          "commits": 704,
+          "public": false,
+          "description": "Early-stage startup: mobile app, backend functions and waitlist."
+        },
+        {
+          "label": "DVM: fest websites & portals",
+          "commits": 230,
+          "public": true,
+          "url": "https://github.com/dvm-bitspilani",
+          "description": "Websites, apps and portals for BITS Pilani fests, built with the Department of Visual Media."
+        },
+        {
+          "label": "Native Apple apps (Swift)",
+          "commits": 193,
+          "public": false,
+          "description": "Personal iOS and macOS apps in SwiftUI."
         },
         {
           "label": "Inlay",
@@ -1873,12 +1890,6 @@
           "public": true,
           "url": "https://github.com/rish-kun/Inlay",
           "description": "Free, open-source screenshot app for Mac: area, window and scrolling screenshots, annotation, blur, OCR, backdrops and pinning. A lightweight app that AI agents (Claude Code, Codex, Gemini CLI) can use too."
-        },
-        {
-          "label": "Native Apple apps (Swift)",
-          "commits": 75,
-          "public": false,
-          "description": "Personal iOS and macOS apps in SwiftUI."
         },
         {
           "label": "study-notes",
